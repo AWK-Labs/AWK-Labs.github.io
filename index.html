@@ -1,329 +1,278 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alexander Kennedy | Public Service &amp; Technology</title>
-  <meta name="description" content="Alexander Kennedy is a Maine legislative aide, civic volunteer and technology professional based in Westbrook." />
-  <meta name="theme-color" content="#0f172a" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alexander Kennedy — Maine legislative aide, civic volunteer and technology professional. Public service, community leadership and practical software projects.">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="color-scheme" content="light dark">
+  <title>Alexander Kennedy — Public service &amp; technology</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      const saved = localStorage.getItem('ak-theme');
+      document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (_) {}
+  </script>
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
-    <div class="brand">Alexander Kennedy</div>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <nav class="site-nav" id="primary-navigation" aria-label="Primary">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#civic">Civic work</a></li>
-        <li><a href="#portfolio">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <div class="social-links" aria-label="Social links">
-      <a href="mailto:awkennedy97@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20 4H4c-1.326 0-2.402 1.074-2.402 2.4L1.6 17.6C1.6 18.926 2.674 20 4 20h16c1.326 0 2.4-1.074 2.4-2.4V6.4C22.4 5.074 21.326 4 20 4zm-.24 3.02-7.76 4.85-7.76-4.85V6.4l7.76 4.85 7.76-4.85v.62z"/></svg>
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Alexander Kennedy home">
+        <span class="monogram" aria-hidden="true">AK<span>.</span></span>
+        <span class="wordmark-name">Alexander Kennedy</span>
       </a>
-      <a href="https://www.linkedin.com/in/alexwkennedy/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.85-3.037-1.853 0-2.136 1.447-2.136 2.941v5.665H9.354V9h3.414v1.561h.048c.476-.9 1.637-1.85 3.368-1.85 3.6 0 4.266 2.37 4.266 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.554V9h3.565v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-      </a>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#public-service">Public service</a>
+        <a href="#civic">Civic leadership</a>
+        <a href="#portfolio">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13.2a8.8 8.8 0 0 1-10-10 8.9 8.9 0 1 0 10 10Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+        </button>
+        <button class="icon-button nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <section class="hero" id="about">
-      <div class="hero-content">
-        <p class="eyebrow">Public service · Civic engagement · Technology</p>
-        <h1>Alexander Kennedy</h1>
-        <p class="lede">I work at the intersection of public service, policy and technology. As a legislative aide in the Maine Senate Majority Office, I help connect people with their government and make the legislative process more accessible.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#resume">View experience</a>
-          <a class="btn ghost" href="mailto:awkennedy97@gmail.com">Email Me</a>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="overline location-label"><span class="status-dot" aria-hidden="true"></span> Based in Westbrook, Maine</p>
+        <h1 id="hero-title">Alexander<br class="hero-break"> Kennedy<span class="accent">.</span></h1>
+        <p class="hero-subtitle">Public service.<br> Community. <em>Technology.</em></p>
+        <p class="hero-intro">I'm a Maine legislative aide with a background in cybersecurity and technology. I care about making government more accessible and building tools that make everyday work a little better.</p>
+        <div class="button-row">
+          <a class="button primary" href="#public-service">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-panel">
-        <div class="stat-card">
-          <p class="stat-label">Public service</p>
-          <p class="stat-value">Maine Senate</p>
-          <p class="stat-subtext">Legislative aide since 2022.</p>
+      <aside class="hero-visual" aria-label="Currently: Maine Senate Majority Office, Westbrook civic service, and independent technology projects">
+        <div class="hero-art" aria-hidden="true">
+          <svg class="contours" viewBox="0 0 460 440" preserveAspectRatio="xMidYMid slice" fill="none">
+            <g stroke="currentColor" stroke-width="1">
+              <path d="M-90 346C5 279 19 380 128 342S265 190 374 229s105 103 188 72"/>
+              <path d="M-90 324C5 257 19 358 128 320S265 168 374 207s105 103 188 72"/>
+              <path d="M-90 302C5 235 19 336 128 298S265 146 374 185s105 103 188 72"/>
+              <path d="M-90 280C5 213 19 314 128 276S265 124 374 163s105 103 188 72"/>
+              <path d="M-90 258C5 191 19 292 128 254S265 102 374 141s105 103 188 72"/>
+              <path d="M-90 236C5 169 19 270 128 232S265 80 374 119s105 103 188 72"/>
+              <path d="M-90 214C5 147 19 248 128 210S265 58 374 97s105 103 188 72"/>
+              <path d="M-90 192C5 125 19 226 128 188S265 36 374 75s105 103 188 72"/>
+              <path d="M-90 170C5 103 19 204 128 166S265 14 374 53s105 103 188 72"/>
+              <path d="M-90 148C5 81 19 182 128 144S265 -8 374 31s105 103 188 72"/>
+            </g>
+            <g stroke="currentColor" stroke-width="1" opacity=".28"><path d="M0 60h460M0 150h460M0 240h460M0 330h460M0 420h460M50 0v440M150 0v440M250 0v440M350 0v440M450 0v440"/></g>
+          </svg>
+          <div class="art-label">MAINE <span>·</span> 01</div>
+          <span class="art-monogram">AK<span>.</span></span>
+          <div class="art-coordinate">MAINE <span>·</span> USA</div>
         </div>
-        <div class="stat-card">
-          <p class="stat-label">Community</p>
-          <p class="stat-value">Westbrook, ME</p>
-          <p class="stat-subtext">Civic engagement and nonprofit board service.</p>
+        <div class="current-panel">
+          <p class="overline">Currently</p>
+          <div class="current-item"><span class="current-number">01</span><span><strong>Legislative aide</strong><small>Maine Senate Majority Office</small></span></div>
+          <div class="current-item"><span class="current-number">02</span><span><strong>Civic and nonprofit leadership</strong><small>Westbrook · EqualityMaine</small></span></div>
+          <div class="current-item"><span class="current-number">03</span><span><strong>Building practical software</strong><small>Independent projects</small></span></div>
         </div>
-      </div>
+      </aside>
     </section>
 
-    <section class="section">
-      <div class="section-header">
-        <p class="eyebrow">About</p>
-        <h2>Making the legislative process accessible</h2>
-        <p class="section-desc">I believe government works best when people can understand it, participate in it and get help when they need it.</p>
+    <div class="intro-strip">
+      <div class="shell strip-grid">
+        <a href="#public-service"><span class="overline">01 / State government</span><strong>Policy &amp; constituent service</strong><span aria-hidden="true">↗</span></a>
+        <a href="#civic"><span class="overline">02 / Community</span><strong>Civic leadership</strong><span aria-hidden="true">↗</span></a>
+        <a href="#portfolio"><span class="overline">03 / Technology</span><strong>Projects &amp; problem-solving</strong><span aria-hidden="true">↗</span></a>
       </div>
-      <div class="grid two">
-        <article class="card">
-          <h3>About me</h3>
-          <p>I grew up in Jay, Maine, and moved to southern Maine to study cybersecurity at Southern Maine Community College. Before joining the Senate, I worked in IT support, consulting and technology solutions.</p>
-          <p>Today, I bring that background to legislative research, constituent advocacy, communications and practical tools that help people work more effectively.</p>
-        </article>
-        <article class="card">
-          <h3>What I do</h3>
-          <ul class="service-list">
-            <li>
-              <span class="service-icon">🤝</span>
-              <div>
-                <h4>Constituent Services</h4>
-                <p>Help constituents navigate state government and work with agencies to resolve problems.</p>
-              </div>
-            </li>
-            <li>
-              <span class="service-icon">🗣️</span>
-              <div>
-                <h4>Communications</h4>
-                <p>Draft speeches, testimony, press releases, newsletters and social media content.</p>
-              </div>
-            </li>
-            <li>
-              <span class="service-icon">📜</span>
-              <div>
-                <h4>Legislation</h4>
-                <p>Research policy, track bills and support senators throughout the legislative process.</p>
-              </div>
-            </li>
-            <li>
-              <span class="service-icon">📅</span>
-              <div>
-                <h4>Event Coordination</h4>
-                <p>Organize logistics for in-district meetings and events to deepen engagement.</p>
-              </div>
-            </li>
-          </ul>
-        </article>
-      </div>
-    </section>
+    </div>
 
-    <section id="resume" class="section alt">
-      <div class="section-header">
-        <p class="eyebrow">Resume</p>
-        <h2>Professional snapshot</h2>
-        <p class="section-desc">Experience, education, and skills drawn from legislative work and technology roles.</p>
+    <section class="section shell about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="overline"><span class="section-number">01</span> About</p>
+        <h2 id="about-title">A little about me.</h2>
       </div>
-      <div class="grid two">
-        <div>
-          <h3 class="subheading">Experience</h3>
-          <ul class="timeline">
-            <li>
-              <div class="timeline-header">
-                <h4>Maine Senate Democrats</h4>
-                <span>May 2022 – Present</span>
-              </div>
-              <p class="meta">Legislative Aide, Maine Senate Majority Office · Augusta, Maine</p>
-              <p class="timeline-text">Support state senators with constituent casework, legislative research and bill development, communications, public engagement and day-to-day legislative operations.</p>
-            </li>
-            <li>
-              <div class="timeline-header">
-                <h4>tkc.io</h4>
-                <span>Jun 2021 – Jun 2022</span>
-              </div>
-              <p class="meta">IT Consultant · Portland, Maine</p>
-            </li>
-            <li>
-              <div class="timeline-header">
-                <h4>Reconnect, Inc.</h4>
-                <span>Sep 2019 – Apr 2021</span>
-              </div>
-              <p class="meta">Solutions Specialist · Cumberland, Maine</p>
-            </li>
-            <li>
-              <div class="timeline-header">
-                <h4>Southern Maine Community College</h4>
-                <span>Oct 2015 – Sep 2019</span>
-              </div>
-              <p class="meta">Information System Specialist II · IT Support Analyst III · South Portland, Maine</p>
-            </li>
-          </ul>
+      <div class="about-grid">
+        <div class="story">
+          <p class="large-copy">I grew up in Jay, a small mill town in western Maine, and moved to southern Maine to study cybersecurity at Southern Maine Community College.</p>
+          <p>Before joining the Maine Senate, I worked in IT support, consulting and technology solutions. Today, I bring that problem-solving background to public service: helping constituents navigate state government, supporting policy development and making complicated information easier to understand.</p>
+          <p>Outside of work, I enjoy gaming with friends, experimenting with electronics and building software to solve the kinds of small problems I encounter in everyday life.</p>
         </div>
-        <div class="stack">
-          <div>
-            <h3 class="subheading">Education</h3>
-            <ul class="timeline">
-              <li>
-                <div class="timeline-header">
-                  <h4>Southern Maine Community College</h4>
-                  <span>2015 – 2017</span>
-                </div>
-                <p class="meta">A.A.S. in Cyber Security, Information Security</p>
-              </li>
-            </ul>
+        <aside class="focus-panel">
+          <p class="overline">Areas of interest</p>
+          <div class="focus-list">
+            <span>Public policy &amp; legislative process</span>
+            <span>Constituent advocacy</span>
+            <span>Housing &amp; local planning</span>
+            <span>Communications &amp; speechwriting</span>
+            <span>Civic technology &amp; automation</span>
+            <span>Cybersecurity &amp; information systems</span>
           </div>
-          <div>
-            <h3 class="subheading">Skills</h3>
-            <div class="chip-row">
-              <span class="chip">Legislative Research</span>
-              <span class="chip">Constituent Services</span>
-              <span class="chip">Speech Writing</span>
-              <span class="chip">Press Releases</span>
-              <span class="chip">Column Writing</span>
-              <span class="chip">Constituent Correspondence</span>
-              <span class="chip">Legislative Relations</span>
-              <span class="chip">CRM</span>
-              <span class="chip">Client Onboarding</span>
-              <span class="chip">Workflow Automation</span>
-              <span class="chip">Technology Solutions</span>
-              <span class="chip">Policy Research</span>
-            </div>
-          </div>
-        </div>
+          <a class="inline-link" href="#resume">View my career timeline <span aria-hidden="true">↓</span></a>
+        </aside>
       </div>
     </section>
 
-    <section id="civic" class="section alt">
-      <div class="section-header">
-        <p class="eyebrow">Civic engagement</p>
-        <h2>Service beyond the State House</h2>
-        <p class="section-desc">Community involvement, nonprofit governance and local public service.</p>
+    <section class="section section-tint" id="public-service" aria-labelledby="service-title">
+      <div class="shell">
+        <div class="section-heading section-heading-wide">
+          <div><p class="overline"><span class="section-number">02</span> Public service</p><h2 id="service-title">Work that matters.</h2></div>
+          <p class="section-lede">As a legislative aide, I support the work of elected officials through research, legislation, communications and constituent service. These are some of the initiatives I've been particularly proud to support.</p>
+        </div>
+        <div class="legislation-grid">
+          <article class="bill-card">
+            <div class="bill-top"><span class="bill-number">LD 1120 · 131ST</span><span class="law-status"><span aria-hidden="true">●</span> Enacted 2023</span></div>
+            <h3>Penobscot Narrows Bridge safety</h3>
+            <p>Supported Sen. Chip Curry's work to advance suicide prevention through pedestrian safety barriers on the Penobscot Narrows Bridge. The enacted resolve directed the Maine Department of Transportation to construct and maintain the barriers.</p>
+            <div class="bill-bottom"><span>Public health &amp; safety</span><a class="inline-link" href="https://legislature.maine.gov/legis/bills/display_ps.asp?ld=1120&amp;snum=131" target="_blank" rel="noopener noreferrer">Bill record <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="bill-card">
+            <div class="bill-top"><span class="bill-number">LD 2087 · 131ST</span><span class="law-status"><span aria-hidden="true">●</span> Enacted 2024</span></div>
+            <h3>Utility eminent domain reform</h3>
+            <p>Worked on Sen. Chip Curry's comprehensive legislation strengthening protections for property owners when transmission and distribution utilities exercise eminent domain.</p>
+            <div class="bill-bottom"><span>Property rights &amp; utilities</span><a class="inline-link" href="https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2087&amp;snum=131" target="_blank" rel="noopener noreferrer">Bill record <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="bill-card">
+            <div class="bill-top"><span class="bill-number">LD 1642 · 132ND</span><span class="law-status"><span aria-hidden="true">●</span> Enacted 2025</span></div>
+            <h3>Click-to-cancel consumer protections</h3>
+            <p>Supported Sen. Tim Nangle's legislation to simplify cancellations for subscriptions and health club memberships, helping Maine consumers avoid unnecessary barriers to ending recurring services.</p>
+            <div class="bill-bottom"><span>Consumer protection</span><a class="inline-link" href="https://www.legislature.maine.gov/bills/display_ps.asp?PID=0&amp;paper=SP0650&amp;snum=132" target="_blank" rel="noopener noreferrer">Bill record <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="bill-card">
+            <div class="bill-top"><span class="bill-number">LD 1145 · 132ND</span><span class="law-status"><span aria-hidden="true">●</span> Enacted 2025</span></div>
+            <h3>Mobile home community protections</h3>
+            <p>Supported Sen. Tim Nangle's legislation strengthening park residents' opportunity to purchase their community when it is sold, including a first option to purchase when qualifying residents match a competing offer.</p>
+            <div class="bill-bottom"><span>Housing &amp; consumer protection</span><a class="inline-link" href="https://www.mainelegislature.org/LawMakerWeb/summary.asp?ID=280097597" target="_blank" rel="noopener noreferrer">Bill record <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="editorial-note">These bills were sponsored by the named senators and advanced through a collaborative legislative process. My role was as a legislative aide supporting their work.</p>
       </div>
-      <div class="grid two">
-        <article class="card">
-          <p class="tag">Nonprofit governance</p>
+    </section>
+
+    <section class="section shell" id="civic" aria-labelledby="civic-title">
+      <div class="section-heading section-heading-wide">
+        <div><p class="overline"><span class="section-number">03</span> Civic leadership</p><h2 id="civic-title">Showing up locally.</h2></div>
+        <p class="section-lede">I believe public service extends beyond the State House. I'm involved in nonprofit governance and local government in the community I call home.</p>
+      </div>
+      <div class="civic-grid">
+        <article class="civic-card">
+          <div class="civic-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="13" r="5"/><circle cx="10" cy="18" r="4"/><circle cx="38" cy="18" r="4"/><path d="M14 37v-7a10 10 0 0 1 20 0v7M2 35v-5a8 8 0 0 1 12-7m32 12v-5a8 8 0 0 0-12-7"/></svg></div>
+          <p class="overline">Nonprofit governance</p>
           <h3>EqualityMaine &amp; EqualityMaine Foundation</h3>
-          <p class="meta">Board service · July 2024 – Present</p>
-          <p>Joined EqualityMaine’s board in July 2024 to support advocacy for LGBTQ+ people and families across Maine. Since October 2026, I have served as secretary of both the EqualityMaine and EqualityMaine Foundation boards and as a member of the Executive Committee, preparing meeting minutes and maintaining board records.</p>
+          <p class="civic-dates">Board service · July 2024 – Present</p>
+          <p>Working to support the rights, dignity and well-being of LGBTQ+ people and families across Maine.</p>
+          <ol class="milestones">
+            <li><time datetime="2024-07">July 2024</time><strong>Joined EqualityMaine's board</strong></li>
+            <li><time datetime="2026-10">October 2026 – Present</time><strong>Secretary of both boards · Executive Committee member</strong><span>Prepare meeting minutes and maintain board records.</span></li>
+          </ol>
         </article>
-        <article class="card">
-          <p class="tag">Local government</p>
+        <article class="civic-card">
+          <div class="civic-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 18 18-11 18 11v3H6v-3ZM10 38v-4h28v4M6 41h36M14 24v10m10-10v10m10-10v10"/><circle cx="24" cy="15" r="2"/></svg></div>
+          <p class="overline">Local government</p>
           <h3>Westbrook Planning Board</h3>
-          <p class="meta">Appointed · December 2026</p>
-          <p>Committed to thoughtful local planning that balances housing needs, infrastructure, environmental protection and neighborhood character.</p>
+          <p>Committed to thoughtful local planning that balances the need for housing, infrastructure, environmental protection and neighborhood character.</p>
+          <ol class="milestones">
+            <li><time datetime="2026-12">December 2026</time><strong>Appointed to the Planning Board</strong></li>
+          </ol>
         </article>
       </div>
     </section>
 
-    <section id="portfolio" class="section">
-      <div class="section-header">
-        <p class="eyebrow">Portfolio</p>
-        <h2>Selected projects</h2>
-        <p class="section-desc">A selection of websites and practical software tools, including projects that make legislative workflows more efficient.</p>
-      </div>
-      <div class="card-grid">
-        <article class="card">
-          <div class="card-meta">
-            <p class="tag">Web</p>
-            <p class="meta">HTML · CSS · JS</p>
-          </div>
-          <h3>Personal CV Website</h3>
-          <p>Built a responsive curriculum vitae site to showcase experience and services.</p>
-          <button type="button" class="text-link" data-modal-target="modal-cv">View details →</button>
-        </article>
-        <article class="card">
-          <div class="card-meta">
-            <p class="tag">Web</p>
-            <p class="meta">WordPress</p>
-          </div>
-          <h3>EggaBegga Food Truck</h3>
-          <p>Dynamic marketing site featuring an interactive menu and location tracker for a local food truck.</p>
-          <button type="button" class="text-link" data-modal-target="modal-eggabegga">View details →</button>
-        </article>
-        <article class="card">
-          <div class="card-meta">
-            <p class="tag">Applications</p>
-            <p class="meta">JavaScript · Browser extension</p>
-          </div>
-          <h3>Maine Senator Schedule Generator</h3>
-          <p>Generates reviewable weekly schedules from the public Maine Legislature calendar, with editable events and export options.</p>
-          <button type="button" class="text-link" data-modal-target="modal-week">View details →</button>
-        </article>
+    <section class="section section-border" id="resume" aria-labelledby="experience-title">
+      <div class="shell">
+        <div class="section-heading"><p class="overline"><span class="section-number">04</span> Experience</p><h2 id="experience-title">From technology to public service.</h2></div>
+        <div class="experience-grid">
+          <ol class="career-timeline">
+            <li><span class="career-date">May 2022 — Present</span><div><h3>Maine Senate Majority Office</h3><p class="role">Legislative Aide · Augusta, Maine</p><p>Constituent casework, legislative research and bill development, communications and day-to-day legislative operations.</p></div></li>
+            <li><span class="career-date">Jun 2021 — Jun 2022</span><div><h3>tkc.io</h3><p class="role">IT Consultant · Portland, Maine</p></div></li>
+            <li><span class="career-date">Sep 2019 — Apr 2021</span><div><h3>Reconnect, Inc.</h3><p class="role">Solutions Specialist · Cumberland, Maine</p></div></li>
+            <li><span class="career-date">Oct 2015 — Sep 2019</span><div><h3>Southern Maine Community College</h3><p class="role">Information System Specialist II · IT Support Analyst III</p></div></li>
+          </ol>
+          <aside class="education-panel">
+            <p class="overline">Education</p>
+            <h3>Southern Maine Community College</h3>
+            <p>A.A.S. in Cyber Security, Information Security</p>
+            <p class="mono muted">2015 — 2017</p>
+            <div class="thin-rule"></div>
+            <p class="overline">Skills</p>
+            <div class="tags"><span>Policy research</span><span>Speechwriting</span><span>Constituent services</span><span>Communications</span><span>Information systems</span><span>Workflow automation</span><span>CRM</span><span>Client onboarding</span></div>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="section-header">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's connect</h2>
-        <p class="section-desc">I welcome conversations about public service, civic engagement and technology.</p>
-      </div>
-      <div class="grid two">
-        <div class="contact-card card">
-          <h3>Contact details</h3>
-          <ul class="contact-list">
-            <li>
-              <span class="contact-icon">📧</span>
-              <div>
-                <p class="contact-title">Email</p>
-                <a class="contact-link" href="mailto:awkennedy97@gmail.com">awkennedy97@gmail.com</a>
-              </div>
-            </li>
-            <li>
-              <span class="contact-icon">📍</span>
-              <div>
-                <p class="contact-title">Location</p>
-                <p class="contact-link">Westbrook, Maine, USA</p>
-              </div>
-            </li>
-          </ul>
+    <section class="section section-projects" id="portfolio" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-heading section-heading-wide">
+          <div><p class="overline"><span class="section-number">05</span> Technology &amp; projects</p><h2 id="projects-title">Building useful things.</h2></div>
+          <p class="section-lede">I enjoy designing tools that reduce repetitive work, organize information or make an idea more tangible. Here are a few examples.</p>
         </div>
-        <div class="card contact-card">
-          <h3>Find me online</h3>
-          <p>For professional inquiries, email me or connect with me on LinkedIn. You can also explore my public software projects on GitHub.</p>
-          <div class="hero-actions">
-            <a class="btn primary" href="mailto:awkennedy97@gmail.com">Email me</a>
-            <a class="btn ghost" href="https://www.linkedin.com/in/alexwkennedy/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="btn ghost" href="https://github.com/AWK-Labs" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+        <article class="featured-project">
+          <div class="project-art scheduler-art" aria-hidden="true">
+            <div class="mock-browser"><div class="mock-bar"><span></span><span></span><span></span><b>WEEKLY SCHEDULE</b></div>
+              <div class="mock-calendar"><div><b>MON</b><i></i><i class="short"></i></div><div><b>TUE</b><i class="offset"></i><i></i></div><div><b>WED</b><i></i><i></i><i class="short"></i></div><div><b>THU</b><i class="offset"></i><i class="short"></i></div><div><b>FRI</b><i></i><i class="short"></i></div></div>
+              <div class="mock-footer"><span>Review draft</span><span>Export ↓</span></div>
+            </div>
+            <span class="art-caption">CONCEPT ILLUSTRATION · SAMPLE SCHEDULE</span>
           </div>
+          <div class="featured-copy">
+            <p class="overline featured-label"><span class="status-dot" aria-hidden="true"></span> Featured project / Civic technology</p>
+            <h3>Maine Senator Schedule Generator</h3>
+            <p>Compiling a weekly legislative schedule means collecting and reconciling information from multiple public sources. I built a browser-based tool that combines those sources into a reviewable, editable schedule.</p>
+            <p>It supports saved senator profiles, event review and formatted email and Word exports, with a print-to-PDF option. Human review remains central to the workflow.</p>
+            <div class="tags"><span>JavaScript</span><span>Browser extension</span><span>Document generation</span><span>Workflow automation</span></div>
+          </div>
+        </article>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art small-art cards-art" aria-hidden="true">
+              <div class="playing-card card-a">A<span>♠</span></div><div class="playing-card card-k">K<span>♦</span></div>
+              <span class="art-caption">PROJECT ILLUSTRATION</span>
+            </div>
+            <div class="project-body"><p class="overline">Learning app</p><h3>Blackjack Strategy Trainer</h3><p>An offline-capable, mobile-first progressive web app for practicing blackjack basic strategy. Built with a rules-based decision engine and automated tests.</p><div class="tags"><span>JavaScript</span><span>PWA</span><span>Testing</span></div><details><summary>Project details <span aria-hidden="true">+</span></summary><p>Designed around structured input, reusable hand evaluation, accessibility and explanatory feedback. An experiment in building a dependency-free learning tool.</p></details></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art small-art radar-art" aria-hidden="true">
+              <svg viewBox="0 0 200 145" fill="none" stroke="currentColor" stroke-width="1"><circle cx="100" cy="70" r="23"/><circle cx="100" cy="70" r="45"/><circle cx="100" cy="70" r="67"/><path d="M100 3v134M33 70h134M100 70l54-40"/><path d="m120 44 9-4-4 9-2-3-3-2Zm-50 52 9-4-4 9-2-3-3-2ZM142 100l9-4-4 9-2-3-3-2Z" fill="currentColor"/></svg>
+              <span class="art-caption">PROJECT ILLUSTRATION</span>
+            </div>
+            <div class="project-body"><p class="overline">Data visualization</p><h3>Aircraft Tracker</h3><p>A TypeScript project exploring aircraft tracking and radar-style data visualization.</p><div class="tags"><span>TypeScript</span><span>Web application</span></div><a class="inline-link project-link" href="https://github.com/AWK-Labs/AC-Tracker" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art small-art web-art" aria-hidden="true">
+              <div class="mock-site"><div class="mock-site-nav">EGGABEGGA <span>● ● ●</span></div><div class="mock-site-hero"><span>GOOD FOOD.<br>ON THE GO.</span></div><div class="mock-site-bottom"><i></i><i></i><i></i></div></div>
+              <span class="art-caption">PROJECT ILLUSTRATION</span>
+            </div>
+            <div class="project-body"><p class="overline">Web development</p><h3>EggaBegga Food Truck</h3><p>A WordPress marketing website for a local food truck, built around a menu and a location tracker to help customers find it.</p><div class="tags"><span>WordPress</span><span>Web design</span></div><a class="inline-link project-link" href="https://eggabegga.com" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+          </article>
         </div>
+        <div class="project-foot"><p>More projects and experiments on GitHub, including this website.</p><a class="button secondary" href="https://github.com/AWK-Labs" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <!-- A writing section can be added here when original articles are ready. -->
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div><p class="overline"><span class="section-number">06</span> Contact</p><h2 id="contact-title">Let's connect.</h2><p>I'm always open to conversations about public service, civic engagement, technology and interesting ideas.</p><a class="contact-email" href="mailto:awkennedy97@gmail.com">awkennedy97@gmail.com <span aria-hidden="true">↗</span></a></div>
+        <div class="contact-links"><a href="https://www.linkedin.com/in/alexwkennedy/" target="_blank" rel="noopener noreferrer"><span><strong>LinkedIn</strong><small>Professional connections</small></span><span aria-hidden="true">↗</span></a><a href="https://github.com/AWK-Labs" target="_blank" rel="noopener noreferrer"><span><strong>GitHub</strong><small>Projects and experiments</small></span><span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>
-      <p class="brand">Alexander Kennedy</p>
-      <p class="footnote">Public service, civic engagement and thoughtful technology solutions. Personal website; views are my own.</p>
-    </div>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/alexwkennedy/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://github.com/AWK-Labs" aria-label="GitHub" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="mailto:awkennedy97@gmail.com" aria-label="Email">Email</a>
-    </div>
+    <div class="shell footer-inner"><div><a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">AK<span>.</span></span><span>Alexander Kennedy</span></a><p>Personal website. Views are my own.</p></div><a class="inline-link" href="#top">Back to top ↑</a></div>
   </footer>
-
-  <div class="modal-overlay" data-modal-overlay hidden></div>
-
-  <div class="modal" id="modal-cv" role="dialog" aria-modal="true" hidden aria-labelledby="modal-cv-title">
-    <div class="modal-content">
-      <button class="modal-close" type="button" data-modal-close aria-label="Close dialog">×</button>
-      <h3 id="modal-cv-title">Personal CV Website</h3>
-      <p>I created a personal CV website for my own use using HTML, CSS, and JavaScript to highlight experience and services.</p>
-    </div>
-  </div>
-
-  <div class="modal" id="modal-eggabegga" role="dialog" aria-modal="true" hidden aria-labelledby="modal-eggabegga-title">
-    <div class="modal-content">
-      <button class="modal-close" type="button" data-modal-close aria-label="Close dialog">×</button>
-      <h3 id="modal-eggabegga-title">EggaBegga Food Truck</h3>
-      <p>EggaBegga is a dynamic WordPress site for a food truck business. The site features a modern design, an interactive menu, and an integrated location tracker to help customers find the truck.</p>
-      <a class="text-link" href="https://eggabegga.com" target="_blank" rel="noopener noreferrer">Visit eggabegga.com</a>
-    </div>
-  </div>
-
-  <div class="modal" id="modal-week" role="dialog" aria-modal="true" hidden aria-labelledby="modal-week-title">
-    <div class="modal-content">
-      <button class="modal-close" type="button" data-modal-close aria-label="Close dialog">×</button>
-      <h3 id="modal-week-title">Maine Senator Schedule Generator</h3>
-      <p>A browser-based tool that combines public legislative calendar information with editable schedule drafts. It supports senator profiles, event review, and formatted email and Word exports, plus print-to-PDF support.</p>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
